@@ -85,9 +85,9 @@ if (process.env.NODE_ENV !== 'test' && process.env.VERCEL !== '1') {
     console.log(`[BharatSatya Server] Private storage: secure and non-static`);
     console.log(`[BharatSatya Server] Health endpoint: http://localhost:${PORT}/api/health`);
   };
-  // Locally the API stays loopback-only. Hosted platforms (Render) route traffic
+  // Locally the API stays loopback-only. Hosted platforms (Render, Railway) route traffic
   // through their own proxy and require binding all interfaces.
-  const host = process.env.RENDER ? '0.0.0.0' : '127.0.0.1';
+  const host = process.env.RENDER || process.env.RAILWAY_ENVIRONMENT_ID ? '0.0.0.0' : '127.0.0.1';
   app.listen(PORT, host, onListening);
 }
 
