@@ -2,8 +2,6 @@
 ### AI-Assisted Application Validation & Regulatory Compliance Decision-Support Platform for AICTE
 **Problem Statement:** SIH26261 · AI-Powered Application Validation, Document Authentication and Regulatory Compliance Verification
 
----
-
 ## 1. Executive Summary
 
 **BharatSatya** is a prototype decision-support application for SIH26261. Seeded applications and external-source responses are synthetic demonstrations. Rule references and thresholds have not been independently verified against official AICTE guidance; do not use this prototype to make regulatory decisions.
